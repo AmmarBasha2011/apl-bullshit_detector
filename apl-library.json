@@ -1,0 +1,20 @@
+{
+  "name": "bullshit_detector",
+  "package": "bullshit-detector",
+  "version": "1.0.0",
+  "title": "مكتبة bullshit_detector للغة APL",
+  "description": "مكتبة bullshit_detector للغة APL. كلمات عربية للغة APL تلف حزمة bullshit_detector.",
+  "entry": "bullshit_detector_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bullshit-detector"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bullshit_detector"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bullshit_detector"
+}
