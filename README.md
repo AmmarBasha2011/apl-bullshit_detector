@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة bullshit_detector للغة APL
 
 مكتبة bullshit_detector للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `bullshit_detector`.
